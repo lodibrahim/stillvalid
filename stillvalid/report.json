@@ -8,7 +8,7 @@
   "branch": "main",
   "head_sha": "e2062ee8758d847e7d983b9a6a35aebbe15771d2",
   "mode": "basic",
-  "scanned_at": "2026-11-28T13:10:50Z",
+  "scanned_at": "2026-11-29T13:29:39Z",
   "summary": {
     "issues": {
       "open": 2,
@@ -45,7 +45,7 @@
           "dist-workspace.toml": "blob:3e954041f583371cff73b6c8e087ce9c1dfdfa46"
         }
       },
-      "checked_at": "2026-11-28T13:10:50Z"
+      "checked_at": "2026-11-29T13:29:39Z"
     },
     {
       "kind": "issue",
@@ -61,14 +61,14 @@
         "body_hash": "sha256:df5c7a06c9cc76a77ad2c88f36fb27b66d9e6fe82c14e496749633a1e6d01520",
         "related_files": {}
       },
-      "checked_at": "2026-11-28T13:10:50Z"
+      "checked_at": "2026-11-29T13:29:39Z"
     },
     {
       "kind": "pull",
-      "number": 34,
-      "title": "Bump the cargo group across 1 directory with 6 updates",
-      "url": "https://github.com/lodibrahim/stillvalid/pull/34",
-      "created_at": "2026-11-22T00:33:20Z",
+      "number": 35,
+      "title": "Bump the cargo group across 1 directory with 7 updates",
+      "url": "https://github.com/lodibrahim/stillvalid/pull/35",
+      "created_at": "2026-11-29T00:33:09Z",
       "verdict": "cant_tell",
       "confidence": "low",
       "tier": "none",
@@ -77,9 +77,9 @@
         "related_files": {
           "Cargo.lock": "blob:a80747f0b533fd49000012a42016619688f1f247"
         },
-        "head_sha": "80eb6e6a5ddadbb7e4a888b385bfb9801b275579"
+        "head_sha": "95b7cb3c6916d47322fbf2db7fb7d9e7e00a773a"
       },
-      "checked_at": "2026-11-28T13:10:50Z"
+      "checked_at": "2026-11-29T13:29:39Z"
     },
     {
       "kind": "pull",
@@ -99,7 +99,7 @@
         },
         "head_sha": "65a0b3685d7084eea38c9d08d711db5c1ab4d8b3"
       },
-      "checked_at": "2026-11-28T13:10:50Z"
+      "checked_at": "2026-11-29T13:29:39Z"
     }
   ]
 }
