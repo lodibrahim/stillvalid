@@ -8,7 +8,7 @@
   "branch": "main",
   "head_sha": "e2062ee8758d847e7d983b9a6a35aebbe15771d2",
   "mode": "basic",
-  "scanned_at": "2026-12-24T11:38:53Z",
+  "scanned_at": "2026-12-25T11:37:12Z",
   "summary": {
     "issues": {
       "open": 2,
@@ -45,7 +45,7 @@
           "dist-workspace.toml": "blob:3e954041f583371cff73b6c8e087ce9c1dfdfa46"
         }
       },
-      "checked_at": "2026-12-24T11:38:53Z"
+      "checked_at": "2026-12-25T11:37:12Z"
     },
     {
       "kind": "issue",
@@ -61,7 +61,7 @@
         "body_hash": "sha256:df5c7a06c9cc76a77ad2c88f36fb27b66d9e6fe82c14e496749633a1e6d01520",
         "related_files": {}
       },
-      "checked_at": "2026-12-24T11:38:53Z"
+      "checked_at": "2026-12-25T11:37:12Z"
     },
     {
       "kind": "pull",
@@ -80,7 +80,7 @@
         },
         "head_sha": "f6163755b7c43c4750f872207834215b9e77b9b5"
       },
-      "checked_at": "2026-12-24T11:38:53Z"
+      "checked_at": "2026-12-25T11:37:12Z"
     },
     {
       "kind": "pull",
@@ -100,7 +100,7 @@
         },
         "head_sha": "65a0b3685d7084eea38c9d08d711db5c1ab4d8b3"
       },
-      "checked_at": "2026-12-24T11:38:53Z"
+      "checked_at": "2026-12-25T11:37:12Z"
     }
   ]
 }
